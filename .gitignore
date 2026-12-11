@@ -1,0 +1,22 @@
+# dependencies and build output
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# local AI tooling (installed skills, scratch state, screenshots)
+.agents/
+.claude/
+.taste-skill/
+.playwright-mcp/
+
+# OS / editor
+.DS_Store
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.log
+
+# secrets
+.env
+.env.*
